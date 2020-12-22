@@ -1,3 +1,2 @@
-Welcome to the BendixAntiSpam wiki!
-
-Check out the navigation on the right to find what you're looking for.
+I thought a Wiki was a good idea, but I think it would be redundant and not used.  
+Now I'm stuck with it since I have no clue how to delete pages :)
